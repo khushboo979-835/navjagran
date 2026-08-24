@@ -1,0 +1,34 @@
+# ============================================================
+# Apache Server Configuration – Hostinger Shared Hosting
+# ============================================================
+# Prioritize index.php over Hostinger default placeholders (default.html, index.html)
+DirectoryIndex index.php index.html default.html
+RewriteEngine On
+RewriteBase /
+# 1. Force HTTPS redirection (checks standard HTTPS and proxies)
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# 2. Prevent directory indexing for security
+Options -Indexes
+# 3. Transparently rewrite public assets & upload paths (hides "public/")
+RewriteRule ^assets/(.*)$ public/assets/$1 [L]
+RewriteRule ^uploads/(.*)$ public/uploads/$1 [L]
+# 3b. Automatic fallback for gallery images (.jpg -> .jpeg mapping)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} \.jpg$ [NC]
+RewriteRule ^(.*)\.jpg$ $1.jpeg [NC,L]
+# 4. Redirect virtual paths to MVC front controller
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [QSA,L]
+# 5. Prevent public downloads of database files, configurations, and logs
+<FilesMatch "\.(sql|log|ini|sh|bak|json|yml|md)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
