@@ -145,6 +145,36 @@ class GalleryController extends Controller {
             if ($checkImg12 && $checkImg12->fetchColumn() == 0) {
                 $db->exec("INSERT INTO gallery (album_id, title, description, image_path, sort_order) VALUES (2, 'Yoga and Mindfulness Session', 'Quiet meditation and active breathing exercises in progress.', 'uploads/gallary/img12.jpeg', 12)");
             }
+
+            // Check if img13.jpeg is in database
+            $checkImg13 = $db->query("SELECT COUNT(*) FROM gallery WHERE image_path LIKE '%img13.jpeg%'");
+            if ($checkImg13 && $checkImg13->fetchColumn() == 0) {
+                $db->exec("INSERT INTO gallery (album_id, title, description, image_path, sort_order) VALUES (3, 'Individual Counseling Session', 'One-on-one psychological counseling in dedicated hall.', 'uploads/gallary/img13.jpeg', 13)");
+            }
+
+            // Check if img14.jpeg is in database
+            $checkImg14 = $db->query("SELECT COUNT(*) FROM gallery WHERE image_path LIKE '%img14.jpeg%'");
+            if ($checkImg14 && $checkImg14->fetchColumn() == 0) {
+                $db->exec("INSERT INTO gallery (album_id, title, description, image_path, sort_order) VALUES (1, '12-Step Group Therapy & Recovery Meeting', 'Structured 12-step group therapy and peer support session.', 'uploads/gallary/img14.jpeg', 14)");
+            }
+
+            // Check if img15.jpeg is in database
+            $checkImg15 = $db->query("SELECT COUNT(*) FROM gallery WHERE image_path LIKE '%img15.jpeg%'");
+            if ($checkImg15 && $checkImg15->fetchColumn() == 0) {
+                $db->exec("INSERT INTO gallery (album_id, title, description, image_path, sort_order) VALUES (1, 'Administration & Patient Consultation Desk', 'Supervised consultation and administrative center.', 'uploads/gallary/img15.jpeg', 15)");
+            }
+
+            // Check if img16.jpeg is in database
+            $checkImg16 = $db->query("SELECT COUNT(*) FROM gallery WHERE image_path LIKE '%img16.jpeg%'");
+            if ($checkImg16 && $checkImg16->fetchColumn() == 0) {
+                $db->exec("INSERT INTO gallery (album_id, title, description, image_path, sort_order) VALUES (3, 'Family Consultation & Case Assessment', 'Counseling meeting with patient and family members.', 'uploads/gallary/img16.jpeg', 16)");
+            }
+
+            // Check if img17.jpeg is in database
+            $checkImg17 = $db->query("SELECT COUNT(*) FROM gallery WHERE image_path LIKE '%img17.jpeg%'");
+            if ($checkImg17 && $checkImg17->fetchColumn() == 0) {
+                $db->exec("INSERT INTO gallery (album_id, title, description, image_path, sort_order) VALUES (3, 'Interactive Psychoeducation Session', 'Whiteboard session on addiction recovery and relapse prevention.', 'uploads/gallary/img17.jpeg', 17)");
+            }
         } catch (Exception $e) {
             // silent fail
         }

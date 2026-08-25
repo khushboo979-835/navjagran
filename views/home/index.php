@@ -397,7 +397,7 @@ $sitePhoneForAbout = $settingModelForPhone->get('site_phone') ?: '9939716915';
         <!-- Left Column: Single Image -->
         <div class="about-image-column">
             <div class="about-image-single">
-                <img src="<?= BASE_URL ?>uploads/gallary/img2.jpeg" alt="Nav Jagran Center" class="about-single-img" onerror="this.onerror=null; this.src='<?= BASE_URL ?>uploads/gallary/img3.jpeg';">
+                <img src="<?= BASE_URL ?>uploads/gallary/img15.jpeg" alt="Nav Jagran Center" class="about-single-img" onerror="this.onerror=null; this.src='<?= BASE_URL ?>uploads/gallary/img2.jpeg';">
                 <div class="collage-badge">
                     <i class="fas fa-heartbeat"></i>
                     <span><strong>15+</strong> Years of Care</span>

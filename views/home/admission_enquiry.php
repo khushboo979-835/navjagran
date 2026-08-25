@@ -38,6 +38,10 @@
         
         <div class="assessment-card">
             
+            <div style="margin-bottom: 25px; border-radius: 14px; overflow: hidden; height: 260px; box-shadow: 0 4px 15px rgba(0,0,0,0.05);">
+                <img src="<?= BASE_URL ?>uploads/gallary/img16.jpeg" alt="Admission & Inquiry Desk - Nav Jagran Foundation" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+
             <div style="text-align: center; margin-bottom: 30px;">
                 <h2 style="font-size: 2rem; color: var(--dark); margin-bottom: 10px;">Patient Intake Assessment</h2>
                 <p style="color: #64748b; font-size: 1rem; line-height: 1.6;">Our admissions counseling team is available to assist you. All details submitted through this form are kept strictly confidential.</p>

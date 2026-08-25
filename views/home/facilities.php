@@ -43,7 +43,7 @@
         </div>
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px;">
             
-            <!-- Facility 1 -->
+            <!-- Facility 1: Residential Setup -->
             <div style="background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.02); border: 1px solid #f1f5f9;">
                 <div style="height: 220px; overflow: hidden; position: relative;">
                     <img src="<?= BASE_URL ?>uploads/gallary/img1.jpeg" alt="Residential Wards" style="width: 100%; height: 100%; object-fit: cover;">
@@ -53,27 +53,63 @@
                     <p style="color: #64748b; line-height: 1.6; font-size: 0.95rem;">Well-ventilated dormitories and rooms designed to meet patients' boarding needs. Both AC and non-AC options are available, ensuring clean beds, personal storage lockers, and daily laundry facilities.</p>
                 </div>
             </div>
-            <!-- Facility 2 -->
+
+            <!-- Facility 2: Counseling Hall (img13) -->
             <div style="background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.02); border: 1px solid #f1f5f9;">
                 <div style="height: 220px; overflow: hidden; position: relative;">
-                    <img src="<?= BASE_URL ?>uploads/gallary/img2.jpeg" alt="Counseling Room" style="width: 100%; height: 100%; object-fit: cover;">
+                    <img src="<?= BASE_URL ?>uploads/gallary/img13.jpeg" alt="Counselling Hall" style="width: 100%; height: 100%; object-fit: cover;">
                 </div>
                 <div style="padding: 25px;">
-                    <h3 style="font-size: 1.35rem; color: var(--dark); margin-bottom: 10px; font-weight: 700;">Counseling & Therapy Cabins</h3>
-                    <p style="color: #64748b; line-height: 1.6; font-size: 0.95rem;">Private, noise-free counseling spaces where residents attend individual cognitive behavioral therapy (CBT), psychiatric check-ups, and one-on-one motivational interviewing with our experts.</p>
+                    <h3 style="font-size: 1.35rem; color: var(--dark); margin-bottom: 10px; font-weight: 700;">Individual Counseling Cabins</h3>
+                    <p style="color: #64748b; line-height: 1.6; font-size: 0.95rem;">Private, noise-free counseling spaces where residents attend one-on-one sessions, psychological assessments, cognitive behavioral therapy (CBT), and motivational counseling.</p>
                 </div>
             </div>
-            <!-- Facility 3 -->
+
+            <!-- Facility 3: Class Room (img14) -->
             <div style="background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.02); border: 1px solid #f1f5f9;">
                 <div style="height: 220px; overflow: hidden; position: relative;">
-                    <img src="<?= BASE_URL ?>uploads/gallary/img3.jpeg" alt="Recreation Hall" style="width: 100%; height: 100%; object-fit: cover;">
+                    <img src="<?= BASE_URL ?>uploads/gallary/img14.jpeg" alt="Class Room & 12-Step Session" style="width: 100%; height: 100%; object-fit: cover;">
                 </div>
                 <div style="padding: 25px;">
-                    <h3 style="font-size: 1.35rem; color: var(--dark); margin-bottom: 10px; font-weight: 700;">Recreation & Assembly Hall</h3>
-                    <p style="color: #64748b; line-height: 1.6; font-size: 0.95rem;">A shared lounge area where residents interact during free time, read library books, watch positive media on television, play indoor games like carrom and chess, and attend daily assemblies.</p>
+                    <h3 style="font-size: 1.35rem; color: var(--dark); margin-bottom: 10px; font-weight: 700;">12-Step Recovery Classroom</h3>
+                    <p style="color: #64748b; line-height: 1.6; font-size: 0.95rem;">Dedicated classroom environment where residents study the 12 Traditions & 12 Steps of recovery, share daily reflections, and participate in guided peer-group discussions.</p>
                 </div>
             </div>
-            <!-- Facility 4 -->
+
+            <!-- Facility 4: Doctor Checkup Station (img15) -->
+            <div style="background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.02); border: 1px solid #f1f5f9;">
+                <div style="height: 220px; overflow: hidden; position: relative;">
+                    <img src="<?= BASE_URL ?>uploads/gallary/img15.jpeg" alt="Doctor Checkup & Consultation Desk" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div style="padding: 25px;">
+                    <h3 style="font-size: 1.35rem; color: var(--dark); margin-bottom: 10px; font-weight: 700;">Doctor & Psychiatric Check-up Desk</h3>
+                    <p style="color: #64748b; line-height: 1.6; font-size: 0.95rem;">Professional medical examination desk equipped with 24/7 CCTV surveillance where visiting doctors and psychiatrists conduct clinical evaluations, check-ups, and health monitoring.</p>
+                </div>
+            </div>
+
+            <!-- Facility 5: Admission & Inquiry Desk (img16) -->
+            <div style="background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.02); border: 1px solid #f1f5f9;">
+                <div style="height: 220px; overflow: hidden; position: relative;">
+                    <img src="<?= BASE_URL ?>uploads/gallary/img16.jpeg" alt="Admission & Inquiry Desk" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div style="padding: 25px;">
+                    <h3 style="font-size: 1.35rem; color: var(--dark); margin-bottom: 10px; font-weight: 700;">Admission & Inquiry Consultation</h3>
+                    <p style="color: #64748b; line-height: 1.6; font-size: 0.95rem;">Welcoming inquiry desk where parents, guardians, and incoming patients receive clear guidance regarding treatment packages, admission terms, and progress reports.</p>
+                </div>
+            </div>
+
+            <!-- Facility 6: Input Class (img17) -->
+            <div style="background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.02); border: 1px solid #f1f5f9;">
+                <div style="height: 220px; overflow: hidden; position: relative;">
+                    <img src="<?= BASE_URL ?>uploads/gallary/img17.jpeg" alt="Input Class Session" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <div style="padding: 25px;">
+                    <h3 style="font-size: 1.35rem; color: var(--dark); margin-bottom: 10px; font-weight: 700;">Psychoeducation & Input Classes</h3>
+                    <p style="color: #64748b; line-height: 1.6; font-size: 0.95rem;">Interactive whiteboard lecture sessions focusing on relapse prevention triggers, emotional management, cognitive restructuring, and life skills training.</p>
+                </div>
+            </div>
+
+            <!-- Facility 7: Yoga Lawn -->
             <div style="background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.02); border: 1px solid #f1f5f9;">
                 <div style="height: 220px; overflow: hidden; position: relative;">
                     <img src="<?= BASE_URL ?>uploads/gallary/img4.jpeg" alt="Yoga Lawn" style="width: 100%; height: 100%; object-fit: cover;">
@@ -83,17 +119,8 @@
                     <p style="color: #64748b; line-height: 1.6; font-size: 0.95rem;">Spacious, open-air grassy fields where residents practice guided yoga, meditation, deep-breathing exercises, and light morning physical workouts to restore physical health.</p>
                 </div>
             </div>
-            <!-- Facility 5 -->
-            <div style="background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.02); border: 1px solid #f1f5f9;">
-                <div style="height: 220px; overflow: hidden; position: relative;">
-                    <img src="<?= BASE_URL ?>uploads/gallary/img5.jpeg" alt="Medical supervision area" style="width: 100%; height: 100%; object-fit: cover;">
-                </div>
-                <div style="padding: 25px;">
-                    <h3 style="font-size: 1.35rem; color: var(--dark); margin-bottom: 10px; font-weight: 700;">24/7 Clinical & Detox Monitoring</h3>
-                    <p style="color: #64748b; line-height: 1.6; font-size: 0.95rem;">Dedicated nursing and medical monitoring station to track patient vital signs, handle drug withdrawal symptoms under medical care, and administer daily medications securely.</p>
-                </div>
-            </div>
-            <!-- Facility 6 -->
+
+            <!-- Facility 8: Hygienic Dining -->
             <div style="background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.02); border: 1px solid #f1f5f9;">
                 <div style="height: 220px; overflow: hidden; position: relative;">
                     <img src="<?= BASE_URL ?>uploads/gallary/img6.jpeg" alt="Hygienic Dining Area" style="width: 100%; height: 100%; object-fit: cover;">
