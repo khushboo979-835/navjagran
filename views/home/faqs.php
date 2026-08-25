@@ -15,8 +15,8 @@
         
         <div style="text-align: center; margin-bottom: 35px;">
             <span style="display: inline-block; padding: 5px 16px; background: rgba(39, 174, 96, 0.1); color: var(--primary, #27ae60); font-weight: 600; font-size: 0.85rem; border-radius: 20px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px;">Help & Support</span>
-            <h2 style="font-size: 2.1rem; color: var(--dark, #1e293b); margin-bottom: 12px; font-weight: 700;">Have Any Questions?</h2>
-            <p style="color: #64748b; font-size: 1rem; line-height: 1.6; max-width: 620px; margin: 0 auto;">Select a language category or search below to find instant answers about Nav Jagran Foundation's rehabilitation process.</p>
+            <h2 style="font-size: 2rem; color: var(--dark, #1e293b); margin-bottom: 12px; font-weight: 700;">Have Any Questions? / अक्सर पूछे जाने वाले प्रश्न</h2>
+            <p style="color: #64748b; font-size: 0.98rem; line-height: 1.6; max-width: 620px; margin: 0 auto;">Select a category or search below to find instant answers about Nav Jagran Foundation's rehabilitation process.</p>
         </div>
 
         <!-- Filter Tabs & Search Bar -->
@@ -30,7 +30,7 @@
                     English FAQs <span class="tab-badge">10</span>
                 </button>
                 <button type="button" class="faq-tab-btn" data-filter="hindi" onclick="filterFaqCategory('hindi', this)">
-                    Hindi FAQs (हिंदी) <span class="tab-badge">22</span>
+                    हिंदी प्रश्नोत्तर (Hindi FAQs) <span class="tab-badge">22</span>
                 </button>
             </div>
 
@@ -89,7 +89,7 @@
                 border-bottom: 2px solid #e2e8f0;
             }
             .faq-group-heading h3 {
-                font-size: 1.25rem;
+                font-size: 1.2rem;
                 font-weight: 700;
                 color: var(--dark, #1e293b);
                 margin: 0;
@@ -131,8 +131,8 @@
             }
             
             summary.faq-question {
-                padding: 16px 20px;
-                font-size: 1rem;
+                padding: 15px 20px;
+                font-size: 0.98rem;
                 font-weight: 600;
                 color: #1e293b;
                 cursor: pointer;
@@ -155,7 +155,7 @@
             }
             .faq-q-text {
                 flex: 1;
-                line-height: 1.5;
+                line-height: 1.55;
             }
             .faq-icon-arrow {
                 font-size: 0.85rem;
@@ -172,7 +172,7 @@
                 padding: 0 20px 18px 20px;
                 color: #475569;
                 line-height: 1.7;
-                font-size: 0.95rem;
+                font-size: 0.94rem;
                 text-align: left;
                 border-top: 1px solid #f1f5f9;
                 margin-top: 0;
@@ -206,8 +206,8 @@
         <!-- No search results message -->
         <div id="noFaqResults" class="no-faq-results">
             <i class="fas fa-search" style="font-size: 2rem; color: #cbd5e1; margin-bottom: 10px; display: block;"></i>
-            <h4 style="font-size: 1.1rem; color: #334155; margin-bottom: 5px;">No matching questions found</h4>
-            <p style="font-size: 0.9rem; margin: 0;">Try searching with different keywords or browse through the categories.</p>
+            <h4 style="font-size: 1.1rem; color: #334155; margin-bottom: 5px;">No matching questions found / कोई प्रश्न नहीं मिला</h4>
+            <p style="font-size: 0.9rem; margin: 0;">Try searching with different keywords or select a category above.</p>
         </div>
 
         <!-- ============================================== -->
@@ -358,7 +358,7 @@
         <!-- ============================================== -->
         <div class="faq-group-wrapper" id="group-hindi" data-section="hindi">
             <div class="faq-group-heading">
-                <h3>Hindi FAQs (हिंदी प्रश्नोत्तर)</h3>
+                <h3>हिंदी में पूछे जाने वाले प्रश्न (Hindi FAQs)</h3>
                 <span class="lang-tag hindi-tag">हिंदी (22)</span>
             </div>
 
@@ -366,242 +366,242 @@
                 <!-- Hindi FAQ 1 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">1. Nasha Mukti Kendra mein kin logon ko admission diya jata hai?</span>
+                        <span class="faq-q-text">1. नशा मुक्ति केंद्र में किन लोगों को प्रवेश (एडमिशन) दिया जाता है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        NAV JAGRAN FOUNDATION mein un purushon ko rehabilitation support diya jata hai jo alcohol, drugs ya kisi anya nasha sambandhi problem se recovery ki taraf badhna chahte hain. Admission se pehle vyakti ki situation ko samajhna zaroori hota hai.
+                        नव जागरण फाउंडेशन (NAV JAGRAN FOUNDATION) में उन पुरुषों को पुनर्वास (Rehabilitation) सहायता दी जाती है जो शराब (अल्कोहल), ड्रग्स या किसी अन्य नशा संबंधी समस्या से उबरकर रिकवरी की ओर बढ़ना चाहते हैं। प्रवेश से पहले व्यक्ति की शारीरिक व मानसिक स्थिति का मूल्यांकन करना आवश्यक होता है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 2 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">2. Kya family member khud se admission kara sakta hai?</span>
+                        <span class="faq-q-text">2. क्या परिवार के सदस्य खुद से मरीज का एडमिशन करा सकते हैं?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Family pehle centre se baat karke poori information le sakti hai. Admission ka decision vyakti ki condition, requirement aur centre ki assessment ke according kiya jata hai.
+                        हाँ, परिवार के सदस्य पहले केंद्र से संपर्क करके पूरी जानकारी प्राप्त कर सकते हैं। एडमिशन का निर्णय व्यक्ति की वर्तमान स्थिति, आवश्यकताओं और केंद्र के मूल्यांकन (Assessment) के आधार पर लिया जाता है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 3 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">3. Nasha chhodne ke liye rehabilitation centre mein kitna samay rehna padta hai?</span>
+                        <span class="faq-q-text">3. नशा मुक्ति और पुनर्वास के लिए केंद्र में कितना समय रहना पड़ता है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Har person ke liye duration same nahi hota. Recovery ki progress, addiction ki severity aur individual needs ke according stay period decide kiya jata hai. Isliye bina assessment ke fixed duration batana sahi nahi hoga.
+                        हर व्यक्ति के लिए रहने की अवधि समान नहीं होती है। रिकवरी की प्रगति, लत की गंभीरता और व्यक्तिगत आवश्यकताओं के आधार पर रहने का समय तय किया जाता है। इसलिए बिना प्रारंभिक मूल्यांकन के कोई निश्चित समय-सीमा तय करना उचित नहीं होगा।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 4 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">4. Centre mein recovery ke dauran kya activities hoti hain?</span>
+                        <span class="faq-q-text">4. केंद्र में रिकवरी और उपचार के दौरान क्या-क्या गतिविधियां होती हैं?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Daily routine mein counselling, recovery-related discussions, reading sessions, group activities, self-reflection aur 12-Step based recovery work jaise activities shamil ho sakti hain. Routine ka purpose discipline aur recovery par focus banana hai.
+                        दैनिक दिनचर्या में व्यक्तिगत व ग्रुप काउंसलिंग, रिकवरी से संबंधित चर्चाएं, पठन सत्र (Reading sessions), सामूहिक गतिविधियां, आत्म-चिंतन और 12-स्टेप आधारित रिकवरी कार्यक्रम शामिल होते हैं। इस दिनचर्या का मुख्य उद्देश्य अनुशासन और रिकवरी पर ध्यान केंद्रित करना है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 5 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">5. Kya yahan counselling bhi hoti hai?</span>
+                        <span class="faq-q-text">5. क्या केंद्र में काउंसलिंग (परामर्श) की सुविधा भी होती है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Haan. Counselling recovery process ka important part hai. Individual situation ko samajhne, family-related concerns, behaviour aur recovery ke challenges par discussion kiya jata hai.
+                        हाँ, काउंसलिंग इस रिकवरी प्रक्रिया का सबसे महत्वपूर्ण हिस्सा है। इसके अंतर्गत व्यक्ति की मानसिक स्थिति को समझने, पारिवारिक चिंताओं, व्यवहार परिवर्तन और रिकवरी में आने वाली चुनौतियों पर विस्तार से चर्चा की जाती है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 6 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">6. Kya centre mein 12-Step programme follow kiya jata hai?</span>
+                        <span class="faq-q-text">6. क्या केंद्र में 12-स्टेप (12-Step) रिकवरी प्रोग्राम का पालन किया जाता है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Haan, centre mein 12-Step based recovery approach ko programme ka ek important hissa maana jata hai. Iske through resident ko apne addiction, behaviour aur recovery journey ko samajhne mein support diya jata hai.
+                        हाँ, हमारे केंद्र में 12-स्टेप आधारित रिकवरी पद्धति को कार्यक्रम का एक अनिवार्य हिस्सा माना जाता है। इसके माध्यम से मरीज को अपनी लत, व्यवहार और जीवनशैली में सकारात्मक सुधार लाने में पूरी सहायता मिलती है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 7 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">7. Alcohol ki problem aur drug addiction dono ke liye admission ho sakta hai?</span>
+                        <span class="faq-q-text">7. क्या शराब (अल्कोहल) और ड्रग्स दोनों प्रकार की लत के लिए एडमिशन हो सकता है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Centre mein alcohol aur drug-related addiction ke cases ke liye rehabilitation support available hai. Lekin har case alag hota hai, isliye admission se pehle proper discussion aur assessment zaroori hai.
+                        हाँ, हमारे केंद्र में शराब और नशीली दवाओं (ड्रग्स) दोनों प्रकार की लत से पीड़ित व्यक्तियों के लिए पुनर्वास सहायता उपलब्ध है। चूंकि प्रत्येक मामला अलग होता है, इसलिए प्रवेश से पहले उचित चर्चा और मूल्यांकन जरूरी होता है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 8 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">8. Kya nasha chhodne ke baad dobara relapse ho sakta hai?</span>
+                        <span class="faq-q-text">8. क्या नशा छोड़ने के बाद दोबारा लत लगने (रिलैप्स) की संभावना होती है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Recovery ek ongoing process hai. Relapse ka risk person ki situation aur recovery support par depend kar sakta hai. Isi wajah se counselling, routine, support system aur follow-up ko important maana jata hai.
+                        रिकवरी एक सतत और निरंतर चलने वाली प्रक्रिया है। रिलैप्स (Relapse) का जोखिम व्यक्ति की मानसिक स्थिति और मिलने वाले सपोर्ट पर निर्भर करता है। इसी कारण काउंसलिंग, अनुशासित दिनचर्या, मजबूत सपोर्ट सिस्टम और नियमित फॉलो-अप को अत्यंत महत्वपूर्ण माना जाता है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 9 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">9. Family recovery mein kaise help kar sakti hai?</span>
+                        <span class="faq-q-text">9. रिकवरी प्रक्रिया में परिवार कैसे मदद कर सकता है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Family ka supportive aur patient attitude bahut important hota hai. Recovery ke dauran unnecessary pressure ya baar-baar purani baaton ko lekar discussion karne ke bajay positive communication aur professional guidance follow karna helpful hota hai.
+                        परिवार का सकारात्मक और धैर्यपूर्ण दृष्टिकोण बहुत आवश्यक होता है। रिकवरी के दौरान अनावश्यक दबाव बनाने या पुरानी बातों को बार-बार दोहराने के बजाय सकारात्मक बातचीत करना और विशेषज्ञों के मार्गदर्शन का पालन करना सबसे अधिक मददगार होता है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 10 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">10. Kya admission se pehle centre visit kiya ja sakta hai?</span>
+                        <span class="faq-q-text">10. क्या एडमिशन से पहले केंद्र का दौरा (Visit) किया जा सकता है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Haan, family centre par visit karke facilities, routine aur programme ke baare mein information le sakti hai. Visit se pehle centre se timing confirm karna better rahega.
+                        हाँ, परिवार के सदस्य केंद्र पर आकर उपलब्ध सुविधाओं, दैनिक दिनचर्या और उपचार कार्यक्रम के बारे में प्रत्यक्ष जानकारी प्राप्त कर सकते हैं। विजिट करने से पहले फोन पर समय की पुष्टि (Confirm) करना बेहतर रहेगा।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 11 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">11. Kya medicines bhi di jati hain?</span>
+                        <span class="faq-q-text">11. क्या उपचार के दौरान दवाइयां भी दी जाती हैं?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Medicine ki requirement person ki medical condition par depend karti hai. Medical treatment ke matter mein qualified medical professional ki advice ko priority di jati hai. Centre bina medical assessment ke medicine ko recovery ka substitute nahi maanta.
+                        दवाइयों की आवश्यकता व्यक्ति की चिकित्सकीय स्थिति (Medical condition) पर निर्भर करती है। दवाओं के मामले में योग्य चिकित्सकों (Doctors) की सलाह को ही प्राथमिकता दी जाती है। केंद्र चिकित्सकीय परामर्श के बिना किसी भी दवा को रिकवरी का विकल्प नहीं मानता।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 12 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">12. Alcohol withdrawal ke samay kya karna chahiye?</span>
+                        <span class="faq-q-text">12. अल्कोहल विड्रॉल (शराब छोड़ने पर होने वाले लक्षणों) के समय क्या करना चाहिए?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Alcohol withdrawal kuch logon mein serious medical complications ka risk rakh sakta hai. Severe symptoms hone par ghar par khud se treatment karne ke bajay qualified doctor ya emergency medical service se turant help leni chahiye.
+                        अल्कोहल विड्रॉल के समय कुछ लोगों में गंभीर स्वास्थ्य संबंधी जटिलताएं हो सकती हैं। गंभीर लक्षण दिखने पर घर पर खुद से इलाज करने के बजाय योग्य डॉक्टर, आपातकालीन चिकित्सा सेवा या पुनर्वास केंद्र से तुरंत चिकित्सीय सहायता लेनी चाहिए।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 13 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">13. Kya patient ko centre mein daily routine follow karna hota hai?</span>
+                        <span class="faq-q-text">13. क्या मरीज को केंद्र में दैनिक दिनचर्या का सख्ती से पालन करना होता है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Haan. Structured daily routine recovery environment ka important part hai. Ismein waking time, meals, sessions, reading, group activities, counselling aur rest ka proper schedule rakha ja sakta hai.
+                        हाँ, एक संरचित और अनुशासित दिनचर्या रिकवरी के माहौल का एक महत्वपूर्ण अंग है। इसमें सुबह जागने, भोजन, सत्र, पठन, सामूहिक गतिविधियां, काउंसलिंग और आराम का एक निश्चित व संतुलित समय निर्धारित होता है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 14 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">14. Kya family resident se mil sakti hai?</span>
+                        <span class="faq-q-text">14. क्या परिवार के सदस्य केंद्र में भर्ती मरीज से मिल सकते हैं?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Family meeting ke rules centre ke current schedule aur resident ki recovery requirements ke according hote hain. Visit se pehle centre se current visiting guidelines confirm karna best rahega.
+                        परिवार से मिलने के नियम केंद्र के निर्धारित शेड्यूल और मरीज की रिकवरी स्थिति के अनुसार तय होते हैं। मुलाकात के लिए आने से पहले केंद्र से वर्तमान विजिटिंग गाइडलाइन्स की पुष्टि करना सबसे उचित रहता है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 15 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">15. Kya recovery programme complete hone ke baad bhi support milta hai?</span>
+                        <span class="faq-q-text">15. क्या रिकवरी प्रोग्राम पूरा होने के बाद भी सहायता (आफ्टरकेयर सपोर्ट) मिलती है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Recovery centre se discharge hone ke baad bhi support aur follow-up useful ho sakta hai. Individual requirement ke according aftercare aur follow-up guidance par discussion kiya ja sakta hai.
+                        हाँ, केंद्र से डिस्चार्ज होने के बाद भी निरंतर रिकवरी के लिए फॉलो-अप बहुत लाभकारी होता है। व्यक्ति की आवश्यकतानुसार आफ्टरकेयर (Aftercare) और नियमित मार्गदर्शन प्रदान किया जाता है ताकि वह दोबारा लत में न पड़े।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 16 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">16. Kya har person ke liye same recovery programme hota hai?</span>
+                        <span class="faq-q-text">16. क्या प्रत्येक व्यक्ति के लिए एक जैसा ही रिकवरी प्रोग्राम होता है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Nahi. Addiction history, behaviour, family situation aur recovery needs person-to-person different ho sakti hain. Isi liye practical recovery plan individual situation ko dhyan mein rakhkar samajhna chahiye.
+                        नहीं, नशे का इतिहास, व्यवहार, पारिवारिक पृष्ठभूमि और रिकवरी की आवश्यकताएं हर व्यक्ति की अलग-अलग होती हैं। इसीलिए प्रत्येक व्यक्ति की स्थिति को ध्यान में रखकर व्यक्तिगत रिकवरी योजना तैयार की जाती है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 17 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">17. Kya NAV JAGRAN FOUNDATION sirf male residents ke liye hai?</span>
+                        <span class="faq-q-text">17. क्या नव जागरण फाउंडेशन केवल पुरुष मरीजों के लिए है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Haan. NAV JAGRAN FOUNDATION ka residential rehabilitation programme male residents ke liye hai.
+                        हाँ, नव जागरण फाउंडेशन (NAV JAGRAN FOUNDATION) का आवासीय पुनर्वास कार्यक्रम (Residential Rehabilitation Programme) केवल पुरुष मरीजों के लिए समर्पित है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 18 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">18. Ranchi mein Nasha Mukti Kendra choose karte samay family ko kya dekhna chahiye?</span>
+                        <span class="faq-q-text">18. रांची में नशा मुक्ति केंद्र चुनते समय परिवार को किन बातों का ध्यान रखना चाहिए?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Family ko sirf promises ya advertisements par depend nahi karna chahiye. Centre ka actual environment, staff, counselling process, medical support, daily routine, documentation aur aftercare arrangements ke baare mein pehle proper information lena important hai.
+                        परिवार को केवल विज्ञापनों या वादों पर निर्भर नहीं रहना चाहिए। केंद्र का वास्तविक माहौल, अनुभवी स्टाफ, काउंसलिंग प्रक्रिया, डॉक्टरी सहायता, दैनिक दिनचर्या, उचित डॉक्यूमेंटेशन और आफ्टरकेयर व्यवस्था के बारे में पहले पूरी जानकारी लेना अत्यंत आवश्यक है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 19 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">19. Admission ke liye family ko kya information deni chahiye?</span>
+                        <span class="faq-q-text">19. एडमिशन के समय परिवार को मरीज के बारे में क्या-क्या जानकारी देनी चाहिए?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Family ko addiction history, alcohol/drug use ki information, current medicines, previous treatment, medical problems aur emergency contact jaise relevant details honestly share karni chahiye. Accurate information se centre ko resident ki needs samajhne mein help milti hai.
+                        परिवार को नशे का इतिहास, वर्तमान दवाएं, पूर्व में किए गए इलाज, अन्य स्वास्थ्य समस्याएं और आपातकालीन संपर्क विवरण ईमानदारी से साझा करना चाहिए। सही जानकारी से केंद्र को मरीज की आवश्यकताओं के अनुसार सही देखभाल योजना बनाने में मदद मिलती है।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 20 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">20. NAV JAGRAN FOUNDATION ka main objective kya hai?</span>
+                        <span class="faq-q-text">20. नव जागरण फाउंडेशन का मुख्य उद्देश्य क्या है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Hamari koshish ek structured aur supportive environment provide karna hai jahan resident apni addiction ko samajhne, recovery routine develop karne aur sober life ki taraf badhne par focus kar sake.
+                        हमारा मुख्य उद्देश्य एक अनुशासित, सुरक्षित और सहयोगात्मक वातावरण प्रदान करना है, जहाँ मरीज अपनी लत को समझ सके, स्वस्थ दिनचर्या विकसित कर सके और एक नशामुक्त व सम्मानजनक जीवन की ओर अग्रसर हो सके।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 21 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">21. Kya nasha mukti ka result har person mein same hota hai?</span>
+                        <span class="faq-q-text">21. क्या नशा मुक्ति का परिणाम हर व्यक्ति में एक समान होता है?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Nahi. Recovery ka result person ki commitment, addiction history, family support, treatment participation aur kai other factors par depend karta hai. Isliye koi bhi genuine centre guaranteed recovery ka promise nahi kar sakta.
+                        नहीं, रिकवरी का परिणाम व्यक्ति के संकल्प, नशे के इतिहास, पारिवारिक सहयोग और उपचार में भागीदारी जैसे कई कारकों पर निर्भर करता है। इसीलिए कोई भी प्रामाणिक केंद्र 100% गारंटीकृत परिणाम का दावा नहीं कर सकता।
                     </div>
                 </details>
 
                 <!-- Hindi FAQ 22 -->
                 <details class="faq-item">
                     <summary class="faq-question">
-                        <span class="faq-q-text">22. Nasha Mukti Kendra mein admission lene se pehle family ko kya karna chahiye?</span>
+                        <span class="faq-q-text">22. नशा मुक्ति केंद्र में एडमिशन लेने से पहले परिवार को क्या करना चाहिए?</span>
                         <i class="fas fa-chevron-down faq-icon-arrow"></i>
                     </summary>
                     <div class="faq-content">
-                        Family ko centre se directly baat karke programme, charges, facilities, medical arrangements, visiting rules, admission process aur discharge/aftercare policy ke baare mein clear information leni chahiye. Kisi bhi important decision se pehle details samajhna zaroori hai.
+                        परिवार को केंद्र से सीधे संपर्क करके उपचार कार्यक्रम, शुल्क (Charges), सुविधाएं, मेडिकल व्यवस्था, मिलने के नियम (Visiting rules), एडमिशन प्रक्रिया और डिस्चार्ज/आफ्टरकेयर नीतियों के बारे में स्पष्ट जानकारी प्राप्त करनी चाहिए।
                     </div>
                 </details>
             </div>
@@ -612,14 +612,14 @@
             <div style="width: 50px; height: 50px; background: rgba(39, 174, 96, 0.1); color: var(--primary, #27ae60); border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 1.3rem; margin-bottom: 12px;">
                 <i class="fas fa-headset"></i>
             </div>
-            <h3 style="font-size: 1.3rem; color: var(--dark, #1e293b); margin-bottom: 8px; font-weight: 700;">Still have questions?</h3>
-            <p style="color: #64748b; font-size: 0.95rem; margin-bottom: 20px; max-width: 500px; margin-left: auto; margin-right: auto;">If your queries are not listed above, please feel free to call our 24/7 confidential counseling helpline.</p>
+            <h3 style="font-size: 1.3rem; color: var(--dark, #1e293b); margin-bottom: 8px; font-weight: 700;">क्या आपके पास अन्य प्रश्न हैं?</h3>
+            <p style="color: #64748b; font-size: 0.95rem; margin-bottom: 20px; max-width: 500px; margin-left: auto; margin-right: auto;">यदि आपका प्रश्न ऊपर सूचीबद्ध नहीं है, तो कृपया हमारे 24/7 निःशुल्क और गोपनीय परामर्श हेल्पलाइन पर संपर्क करें।</p>
             <div style="display: flex; justify-content: center; gap: 12px; flex-wrap: wrap;">
                 <a href="tel:+919939716915" class="btn btn-primary" style="padding: 10px 24px; border-radius: 30px; font-size: 0.95rem; display: inline-flex; align-items: center; gap: 8px;">
                     <i class="fas fa-phone-alt"></i> +91 99397 16915
                 </a>
                 <a href="<?= BASE_URL ?>contact" class="btn btn-outline" style="padding: 10px 24px; border-radius: 30px; font-size: 0.95rem; border: 1px solid #cbd5e1; color: #475569; display: inline-flex; align-items: center; gap: 8px;">
-                    <i class="fas fa-envelope"></i> Contact Helpdesk
+                    <i class="fas fa-envelope"></i> संपर्क करें (Contact Us)
                 </a>
             </div>
         </div>
@@ -747,34 +747,34 @@ function searchFaqs() {
     },
     {
       "@type": "Question",
-      "name": "Nasha Mukti Kendra mein kin logon ko admission diya jata hai?",
+      "name": "नशा मुक्ति केंद्र में किन लोगों को प्रवेश (एडमिशन) दिया जाता है?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "NAV JAGRAN FOUNDATION mein un purushon ko rehabilitation support diya jata hai jo alcohol, drugs ya kisi anya nasha sambandhi problem se recovery ki taraf badhna chahte hain. Admission se pehle vyakti ki situation ko samajhna zaroori hota hai."
+        "text": "नव जागरण फाउंडेशन (NAV JAGRAN FOUNDATION) में उन पुरुषों को पुनर्वास (Rehabilitation) सहायता दी जाती है जो शराब (अल्कोहल), ड्रग्स या किसी अन्य नशा संबंधी समस्या से उबरकर रिकवरी की ओर बढ़ना चाहते हैं।"
       }
     },
     {
       "@type": "Question",
-      "name": "Kya family member khud se admission kara sakta hai?",
+      "name": "क्या परिवार के सदस्य खुद से मरीज का एडमिशन करा सकते हैं?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Family pehle centre se baat karke poori information le sakti hai. Admission ka decision vyakti ki condition, requirement aur centre ki assessment ke according kiya jata hai."
+        "text": "हाँ, परिवार के सदस्य पहले केंद्र से संपर्क करके पूरी जानकारी प्राप्त कर सकते हैं। एडमिशन का निर्णय व्यक्ति की वर्तमान स्थिति, आवश्यकताओं और केंद्र के मूल्यांकन (Assessment) के आधार पर लिया जाता है।"
       }
     },
     {
       "@type": "Question",
-      "name": "Nasha chhodne ke liye rehabilitation centre mein kitna samay rehna padta hai?",
+      "name": "नशा मुक्ति और पुनर्वास के लिए केंद्र में कितना समय रहना पड़ता है?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Har person ke liye duration same nahi hota. Recovery ki progress, addiction ki severity aur individual needs ke according stay period decide kiya jata hai. Isliye bina assessment ke fixed duration batana sahi nahi hoga."
+        "text": "हर व्यक्ति के लिए रहने की अवधि समान नहीं होती है। रिकवरी की प्रगति, लत की गंभीरता और व्यक्तिगत आवश्यकताओं के आधार पर रहने का समय तय किया जाता है।"
       }
     },
     {
       "@type": "Question",
-      "name": "Kya NAV JAGRAN FOUNDATION sirf male residents ke liye hai?",
+      "name": "क्या नव जागरण फाउंडेशन केवल पुरुष मरीजों के लिए है?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Haan. NAV JAGRAN FOUNDATION ka residential rehabilitation programme male residents ke liye hai."
+        "text": "हाँ, नव जागरण फाउंडेशन (NAV JAGRAN FOUNDATION) का आवासीय पुनर्वास कार्यक्रम (Residential Rehabilitation Programme) केवल पुरुष मरीजों के लिए समर्पित है।"
       }
     }
   ]
