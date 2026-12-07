@@ -1,6 +1,6 @@
         </div>
     </main>
 </div>
-<script src="<?= BASE_URL ?>public/assets/js/admin.js"></script>
+<script src="<?= BASE_URL ?>assets/js/admin.js"></script>
 </body>
 </html>

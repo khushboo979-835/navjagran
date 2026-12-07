@@ -1,5 +1,8 @@
 User-agent: *
-Allow: /
 Disallow: /admin/
+Disallow: /item/
+Disallow: /*/item/
+Disallow: /*?*item=
+Allow: /
 
-Sitemap: http://localhost/navjagran-foundation/sitemap.xml
+Sitemap: https://navjagranfoundation.in/sitemap.xml

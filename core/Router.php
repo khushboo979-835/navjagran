@@ -81,8 +81,23 @@ class Router {
             }
         }
 
+        // If a request comes for obsolete spam/hacked URL patterns (e.g., /item/...)
+        if (preg_match('#/(?:item|product|goods|shop)/#i', $uri) || preg_match('#^/item#i', $uri)) {
+            http_response_code(410); // 410 Gone tells Google to permanently purge this from index
+            header("X-Robots-Tag: noindex, nofollow, noarchive, nosnippet");
+            header("Cache-Control: no-cache, no-store, must-revalidate");
+            $custom404 = __DIR__ . '/../views/404.php';
+            if (file_exists($custom404)) {
+                require_once $custom404;
+            } else {
+                echo "<h1>410 Page Removed Permanently</h1>";
+            }
+            return;
+        }
+
         // 404 handler
         http_response_code(404);
+        header("X-Robots-Tag: noindex, nofollow");
         $custom404 = __DIR__ . '/../views/404.php';
         if (file_exists($custom404)) {
             require_once $custom404;

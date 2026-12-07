@@ -128,9 +128,15 @@ $currentUri = '/' . ltrim($currentUri, '/');
     <link rel="stylesheet" href="<?= BASE_URL ?>assets/css/style.css?v=1.6">
     <link rel="stylesheet" href="<?= BASE_URL ?>assets/css/responsive.css?v=1.5">
     
-    <!-- Favicon -->
-    <link rel="icon" href="<?= BASE_URL . $siteLogo ?>?v=1.3" type="image/jpeg">
-    <link rel="shortcut icon" href="<?= BASE_URL . $siteLogo ?>?v=1.3" type="image/jpeg">
+    <!-- Favicon & Touch Icons -->
+    <link rel="icon" type="image/x-icon" href="<?= BASE_URL ?>favicon.ico?v=2.0">
+    <link rel="icon" type="image/png" sizes="16x16" href="<?= BASE_URL ?>favicon-16x16.png?v=2.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="<?= BASE_URL ?>favicon-32x32.png?v=2.0">
+    <link rel="icon" type="image/png" sizes="48x48" href="<?= BASE_URL ?>favicon-48x48.png?v=2.0">
+    <link rel="icon" type="image/png" sizes="96x96" href="<?= BASE_URL ?>favicon-96x96.png?v=2.0">
+    <link rel="icon" type="image/png" sizes="192x192" href="<?= BASE_URL ?>favicon-192x192.png?v=2.0">
+    <link rel="apple-touch-icon" sizes="180x180" href="<?= BASE_URL ?>apple-touch-icon.png?v=2.0">
+    <link rel="shortcut icon" href="<?= BASE_URL ?>favicon.ico?v=2.0">
 
     <style>
     /* Classy and Modern Desktop Navbar Adjustments */
@@ -141,35 +147,37 @@ $currentUri = '/' . ltrim($currentUri, '/');
             margin: 0 auto !important;
             padding: 10px 0 !important; /* Slightly more vertical padding for premium breathing room */
         }
+    }
 
-        /* Responsive spacing and font sizing based on viewport width to prevent wrapping */
-        @media (min-width: 992px) and (max-width: 1199px) {
-            .nav-menu ul li {
-                margin-left: 12px !important;
-            }
-            .nav-menu ul li a {
-                font-size: 0.92rem !important; /* Fits smaller laptops perfectly */
-            }
+    /* Responsive spacing and font sizing based on viewport width to prevent wrapping */
+    @media (min-width: 992px) and (max-width: 1199px) {
+        .nav-menu ul li {
+            margin-left: 12px !important;
         }
-
-        @media (min-width: 1200px) and (max-width: 1399px) {
-            .nav-menu ul li {
-                margin-left: 18px !important;
-            }
-            .nav-menu ul li a {
-                font-size: 0.98rem !important; /* Elegant medium size */
-            }
+        .nav-menu ul li a {
+            font-size: 0.92rem !important; /* Fits smaller laptops perfectly */
         }
+    }
 
-        @media (min-width: 1400px) {
-            .nav-menu ul li {
-                margin-left: 24px !important;
-            }
-            .nav-menu ul li a {
-                font-size: 1.05rem !important; /* Classy large size on wide screens */
-            }
+    @media (min-width: 1200px) and (max-width: 1399px) {
+        .nav-menu ul li {
+            margin-left: 18px !important;
         }
+        .nav-menu ul li a {
+            font-size: 0.98rem !important; /* Elegant medium size */
+        }
+    }
 
+    @media (min-width: 1400px) {
+        .nav-menu ul li {
+            margin-left: 24px !important;
+        }
+        .nav-menu ul li a {
+            font-size: 1.05rem !important; /* Classy large size on wide screens */
+        }
+    }
+
+    @media (min-width: 992px) {
         .nav-menu ul li a {
             color: var(--dark) !important; /* Sophisticated deep slate-blue color */
             white-space: nowrap !important; /* Prevent text wrapping */

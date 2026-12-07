@@ -8,14 +8,17 @@ $settingModel = new SettingModel();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?= $pageTitle ?? 'Admin Panel' ?> – Nav Jagran Foundation</title>
-    <link rel="stylesheet" href="<?= BASE_URL ?>public/assets/css/admin.css">
+    <link rel="stylesheet" href="<?= BASE_URL ?>assets/css/admin.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="<?= BASE_URL ?>favicon.ico?v=2.0">
+    <link rel="shortcut icon" href="<?= BASE_URL ?>favicon.ico?v=2.0">
 </head>
 <body>
 <div class="admin-wrapper">
     <aside class="admin-sidebar">
         <div class="sidebar-brand">
-            <img src="<?= BASE_URL . ($settingModel->get('site_logo') ?: 'public/assets/images/logo.png') ?>" alt="Logo">
+            <img src="<?= BASE_URL . ($settingModel->get('site_logo') ?: 'assets/images/logo.png') ?>" alt="Logo">
         </div>
         <nav>
             <ul>

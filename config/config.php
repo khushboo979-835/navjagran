@@ -2,7 +2,8 @@
 // config/config.php
 // Application-wide constants and hosting configurations
 // Dynamic database environment detection (Localhost vs Hostinger Production)
-$isLocalhost = in_array($_SERVER['HTTP_HOST'] ?? '', ['localhost', '127.0.0.1', 'localhost:8000']);
+$rawHost = $_SERVER['HTTP_HOST'] ?? '';
+$isLocalhost = in_array(explode(':', $rawHost)[0], ['localhost', '127.0.0.1', '::1']) || php_sapi_name() === 'cli';
 if ($isLocalhost) {
     define('DB_HOST', 'localhost');
     define('DB_NAME', 'navjagran_db');
@@ -20,12 +21,18 @@ $protocol = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on') ||
 $host = $_SERVER['HTTP_HOST'] ?? 'navjagranfoundation.in';
 $scriptDir = dirname($_SERVER['SCRIPT_NAME'] ?? '');
 $scriptDir = str_replace('\\', '/', $scriptDir);
-if (substr($scriptDir, -6) === '/admin') {
-    $scriptDir = substr($scriptDir, 0, -6);
-} elseif ($scriptDir === '/admin') {
+if ($scriptDir === '.' || $scriptDir === '/' || $scriptDir === './') {
     $scriptDir = '';
 }
-$basePath = rtrim($scriptDir, '/') . '/';
+if (substr($scriptDir, -6) === '/admin') {
+    $scriptDir = substr($scriptDir, 0, -6);
+} elseif ($scriptDir === 'admin' || $scriptDir === '/admin') {
+    $scriptDir = '';
+}
+$basePath = '/' . trim($scriptDir, '/') . '/';
+if ($basePath === '//') {
+    $basePath = '/';
+}
 define('BASE_URL', $protocol . '://' . $host . $basePath);
 define('ADMIN_URL', BASE_URL . 'admin/');
 // Email settings (for password resets)
