@@ -13,7 +13,7 @@ if ($isLocalhost) {
     define('DB_HOST', 'localhost');
     define('DB_NAME', 'u467991428_navjagran_db');
     define('DB_USER', 'u467991428_navjagran_user');
-    define('DB_PASS', '8RltKhOAD>>');
+    define('DB_PASS', '+aaeb^XxJ2');
 }
 // Auto-detect dynamic BASE_URL to work on both local and production without changes
 $protocol = (isset($_SERVER['HTTPS']) && $_SERVER['HTTPS'] === 'on') || 
